@@ -1,30 +1,103 @@
 # 👋 Hi, I'm Himanshu
 
-### 💻 Frontend Developer | React.js Developer | BCA Student
+### 💻 MERN Stack Developer | React.js Developer | BCA Student
 
-I'm a BCA student passionate about **Frontend Development** and building modern, responsive web applications using **React.js and JavaScript**.
+I'm a passionate **MERN Stack Developer** focused on building modern, responsive, and scalable web applications.
 
-I enjoy learning by building projects and continuously improving my development skills.
+I work with **MongoDB, Express.js, React.js, and Node.js**, and I'm also exploring Generative AI and LLM integration to build intelligent applications.
+
+I enjoy solving problems, learning new technologies, and turning ideas into real-world projects.
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 BCA Student
-* 💻 Focused on **Frontend Development**
-* ⚛️ Currently learning and building with **React.js**
-* 🧠 Practicing JavaScript concepts and React fundamentals
-* 🔨 Building projects to improve my development skills
-* 🌱 Currently exploring **Full Stack Development**
-* 🎯 Goal: Become a **Full Stack Developer**
+- 🎓 BCA Student
+- 💻 MERN Stack Developer
+- ⚛️ Frontend Development with React.js
+- 🟢 Backend Development with Node.js & Express.js
+- 🍃 Database Management with MongoDB
+- 🤖 Exploring Generative AI and LLM APIs
+- 🔨 Building Full Stack and AI-powered applications
+- 🎯 Goal: Become a skilled Full Stack & AI Developer
 
--
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Tailwind CSS
+- Bootstrap
+
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
+- JWT Authentication
+- Cookie-based Authentication
+
+**Database**
+- MongoDB
+- Mongoose
+
+**Tools & Technologies**
+- Git & GitHub
+- VS Code
+- Postman
+- ImageKit
+
+**Currently Exploring**
+- Generative AI
+- LLM APIs
+- Prompt Engineering
+- AI Integration
+- RAG & AI Agents
+
+---
 
 ## 📌 Featured Projects
 
+### 🤖 YourMate AI – AI Personal Assistant
+
+An AI-powered personal assistant application designed to make everyday tasks easier using Large Language Models (LLMs).
+
+**Features:** AI Chat, Intelligent Responses, LLM API Integration.
+
+**Tech:** React.js • Node.js • Express.js • Gemini API
+
+**Status:** 🚧 In Development
+
+---
+
+### 🎵 Spotify Clone
+
+A Full Stack Music Streaming Web Application inspired by Spotify.
+
+**Features:** User Authentication, Music Upload, Music Streaming and Backend API Integration.
+
+**Tech:** React.js • Node.js • Express.js • MongoDB • ImageKit
+
+---
+
+### 🖼️ Photo Sharing App
+
+A Full Stack photo-sharing application where users can upload and explore photographs.
+
+**Features:** Image Upload, Dynamic Feed, API Integration and ImageKit Storage.
+
+**Tech:** React.js • Node.js • Express.js • MongoDB • ImageKit
+
+---
+
 ### 📝 I-Notes
 
-A responsive **Notes Management Web Application** built using React.js with user authentication. Users can create, edit, delete and manage their personal notes.
+A responsive Notes Management Web Application built using React.js with user authentication.
+
+**Features:** Create, Edit, Delete and Manage Personal Notes.
 
 **Tech:** React.js • JavaScript • HTML • CSS
 
@@ -32,9 +105,7 @@ A responsive **Notes Management Web Application** built using React.js with user
 
 ### 🖼️ Gallery-App
 
-A modern and responsive React Gallery application where users can **explore, search, view and save photographs**.
-
-The project uses an API to dynamically fetch images and display them in an interactive interface.
+A modern React Gallery application where users can explore, search, view and save photographs.
 
 **Tech:** React.js • JavaScript • CSS • API
 
@@ -42,9 +113,7 @@ The project uses an API to dynamically fetch images and display them in an inter
 
 ### 🧭 Routes-Practice
 
-A React.js project created to understand and practice **React Routing**.
-
-This project helped me learn how to organize multiple pages, create routes and navigate between pages using links and routing functions.
+A React.js project created to understand React Routing, multiple pages and navigation.
 
 **Tech:** React.js • JavaScript
 
@@ -52,27 +121,19 @@ This project helped me learn how to organize multiple pages, create routes and n
 
 ### 👤 Personal-Info
 
-A personal information website created to introduce myself and showcase my **skills, education, projects and contact information**.
+A personal website showcasing my skills, education, projects and contact information.
 
-**Tech:** JavaScript • HTML • CSS
-
----
-
-### ⚛️ UseState-In-React-Minor-Project
-
-A beginner-friendly React project created to understand the **useState Hook** and state management.
-
-The project includes a clean UI with separate CSS styling.
-
-**Tech:** React.js • CSS
+**Tech:** HTML • CSS • JavaScript
 
 ---
 
-### 🧩 Components-Props-Mini-Project
+### ⚛️ React Mini Projects
 
-A React project created to practice **Components and Props**.
-
-The project demonstrates reusable components and dynamic rendering of job-related data.
+Projects created to practice React fundamentals, including:
+- useState Hook
+- Components & Props
+- Reusable Components
+- Dynamic Data Rendering
 
 **Tech:** React.js • JavaScript • CSS
 
@@ -81,34 +142,37 @@ The project demonstrates reusable components and dynamic rendering of job-relate
 ## 📚 Currently Learning
 
 ```text
-HTML & CSS
-     ↓
-JavaScript
-     ↓
-React.js
-     ↓
-Advanced React
-     ↓
-Node.js + Express
-     ↓
-MongoDB
-     ↓
-Full Stack Development 🚀
+Frontend Development
+       ↓
+React.js & Advanced React
+       ↓
+Node.js & Express.js
+       ↓
+MongoDB & Mongoose
+       ↓
+MERN Stack Development
+       ↓
+Generative AI & LLM Integration
+       ↓
+AI-Powered Full Stack Applications 🚀
 ```
 
+---
 
 ## 📈 My Development Journey
 
 ```text
-🌱 Learning
-    ↓
+🌱 Learning New Technologies
+          ↓
 💻 Building Projects
-    ↓
-🧠 Improving Skills
-    ↓
-🚀 Building Real-World Applications
-    ↓
-🎯 Full Stack Developer
+          ↓
+🧠 Improving Development Skills
+          ↓
+⚙️ Developing Full Stack Applications
+          ↓
+🤖 Integrating AI into Projects
+          ↓
+🚀 Building Real-World Solutions
 ```
 
 ---
@@ -119,6 +183,6 @@ Full Stack Development 🚀
 
 ---
 
-### 💡 "Learning every day. Building every day. Improving every day."
+### 💡 "Learning Every Day. Building Every Day. Improving Every Day."
 
 ⭐ Feel free to explore my repositories and follow my development journey!
